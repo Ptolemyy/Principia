@@ -1776,6 +1776,11 @@ public partial class PrincipiaPluginAdapter : ScenarioModule,
   }
 
   private void Precalc() {
+    // A skipped PRELAUNCH frame must not retain the previous frame's true
+    // flag: AdvanceTime did not clear loaded_vessels_, so running the
+    // post-physics cleanup would free all parts of a newly packed vessel.
+    time_is_advancing_ = false;
+
     if (!PluginRunning()) {
       return;
     }

@@ -1,3 +1,7 @@
+# Lie 2026110907 · Precalc fix
+
+This branch resets the advance flag on skipped prelaunch frames. See [build and regression instructions](local-fix/README.md) and [中文说明](修复说明.md).
+
 # Principia
 
 **&lrm;[Lichnerowicz](https://github.com/mockingbirdnest/Principia/wiki/Change-Log#lichnerowicz), the October version of Principia, is available, with new features and bug fixes.  Download it [here for 1.8.1, 1.9.1, 1.10.1, 1.11.0, 1.11.1, 1.11.2, and 1.12.2 to 1.12.5](https://bit.ly/lichnerowicz).**

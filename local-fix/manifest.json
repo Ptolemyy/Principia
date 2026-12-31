@@ -1,0 +1,12 @@
+{
+  "upstream": "https://github.com/mockingbirdnest/Principia",
+  "commit": "242a88d95867b9d39557ed1a40269f51d979cdea",
+  "release": "Lie 2026110907",
+  "archive_url": "https://codeload.github.com/mockingbirdnest/Principia/zip/242a88d95867b9d39557ed1a40269f51d979cdea",
+  "archive_sha256": "1f42f01737c19131c63c265d123379e5999f431150eac8053f6177fe0e568dfa",
+  "modified_source": "ksp_plugin_adapter/ksp_plugin_adapter.cs",
+  "original_source_sha256": "10055f8bcaba7a5155ffb8285bc29b0bfcc0a1d9a3ca7d04e321168afb1db741",
+  "patched_source_sha256": "93a3d30ac23b325ddf720d6a60fa6e1c26fb14e5cbc8e6e70743a00877fedd49",
+  "source_change": "Reset time_is_advancing_ to false at Precalc entry.",
+  "complete_upstream_archive": true
+}
